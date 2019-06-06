@@ -22,7 +22,8 @@ Ribbon wire | Arduino Nano | Engraver | Arduino
 
 
 # Arduino Nano GRBL
-[GRBL 1.1](https://github.com/gnea/grbl/wiki) Can be used to control the PCB Engraver. There is a need to make some changes to the source to make it work. (To be documented)
+[GRBL 1.1 (Official)](https://github.com/gnea/grbl/wiki) Can be used to control the PCB Engraver. There is a need to make some changes to the source to make it work. An edited fork of the official code is available at [GitHub: BillyBag2/PCBMill_grbl](https://github.com/BillyBag2/PCBMill_grbl)
+
 
 # Engraver Pin out
 DType numbering refers to the numbers written on a standard D Type connector.
