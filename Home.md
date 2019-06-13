@@ -1,1 +1,2 @@
-Welcome to the the_space wiki!
+| [[Rooms]] | [[Location]] | [[Equipment]] | [[Membership and access]] | [Issues](https://github.com/cheltenhamhackspace/the_space/issues) |
+|---|---|---|---|---|
