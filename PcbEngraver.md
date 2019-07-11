@@ -57,3 +57,9 @@ D Type | Ribbon | Connection
 23|20| GND
 24|22| GND
 25|24| GND
+
+# Resolution
+The geometry, motors and stepper drivers appear to give a resolution of 4000 steps per inch. This is approximately 157.480 steps/mm
+
+# TODO:
+ADD A DUMP OF THE GRBL SETTINGS TO THIS PAGE.
