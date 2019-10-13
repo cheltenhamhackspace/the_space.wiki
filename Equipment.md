@@ -7,3 +7,7 @@ WIP
 # Printers
 
 [[Hewlett Packard DraftPro DXL]]
+
+# Laser Cutters
+
+[[Laser Cutter]]
