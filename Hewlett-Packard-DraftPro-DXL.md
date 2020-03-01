@@ -1,4 +1,4 @@
-![Class Red Equipment](https://github.com/cheltenhamhackspace/the_space/blob/master/images/wiki_info/green-orange.png)
+![Class Green Equipment](https://github.com/cheltenhamhackspace/the_space/blob/master/images/wiki_info/class-green.png)
 # Protocol
 * Hardware: RS-232
 # YouTube
