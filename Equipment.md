@@ -18,3 +18,7 @@
 [[Laser Cutter]]
 
 ### Infrastructure
+TODO
+
+### Digital Infrastructure
+TODO
