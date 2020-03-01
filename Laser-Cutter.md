@@ -1,3 +1,5 @@
+
+![Class Red Equipment](https://github.com/cheltenhamhackspace/the_space/blob/master/images/wiki_info/class-red.png)
 ## WARNING
 
 **Do not leave the laser unattended when on.  Do not leave material on the laser bed**
