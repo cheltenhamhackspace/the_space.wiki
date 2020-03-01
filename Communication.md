@@ -18,7 +18,7 @@ IF you're on whatapp already just ask in the group and a director will send you 
 Best used for:
 - Asking questions as a member
 - Posting videos, code etc for other members
-- general chat around organisation and coordination (When you agree on something or want to update more widely create or update an issue) 
+- general chat around organisation and coordination (When you agree on something or want to update more widely, create or update an issue, slack free version has a maximum message history so stuff will get deleted over time!) 
 
 # Whatsapp Group
 - **Hackspace Members only**
