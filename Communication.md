@@ -1,7 +1,7 @@
 
 
 # Issues Board
-The issues board acts in the place of a traditional forum for the space, it's linked to the Slack group so anything posted to the issues board will alert within the slack group.
+The issues board acts in the place of a traditional forum for the space, it's linked to the Slack group so anything posted to the issues board will alert within the Slack.
 
 ### Best used for
 - Registering issues with the space, whether that be the building or any of the tools
