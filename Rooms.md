@@ -1,5 +1,5 @@
 # Downstairs
-Down stairs comprises of the 3 main rooms and lobby
+Down stairs comprises of the 3 main rooms and lobby, all of the 'Dirty' working occurs here.
 
 ## Dirty Working Room
 PIC TODO
@@ -12,7 +12,7 @@ Exactly what it says on the tin, all dirty and dusty work should be done in this
 TODO
 
 # Upstairs
-TODO
+The Hackspaces' 'cleaner' environment; basically anything that doesn't ruin the carpet, main things are generally Sewing and Textiles in the front, plus computing/coding in the main room. Though upstairs has also seen the occasional board-games night!
 
 ## Main room
 <img src="https://github.com/cheltenhamhackspace/the_space/blob/master/images/1a_runnings/upstairs_main.jpg" alt="Main room Upstairs" width="400"/>
