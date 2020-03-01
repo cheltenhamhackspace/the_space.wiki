@@ -20,7 +20,7 @@ Best used for:
 - Posting videos, code etc for other members
 - general chat around organisation and coordination (When you agree on something or want to update more widely, create or update an issue, slack free version has a maximum message history so stuff will get deleted over time!) 
 
-# Whatsapp Group
+# WhatsApp Group
 - **Hackspace Members only**
 
 ### How to get it?
