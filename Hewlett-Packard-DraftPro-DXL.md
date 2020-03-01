@@ -1,3 +1,4 @@
+![Class Red Equipment](https://github.com/cheltenhamhackspace/the_space/blob/master/images/wiki_info/class-orange.png)
 # Protocol
 * Hardware: RS-232
 # YouTube
