@@ -27,4 +27,4 @@ Best used for:
  - Ask one of the directors to add you to the group (You'll have to provide a phone number, obviously)
 
 ### Best used for
- - Stuff that immediately requires a director or general input (We don;t want to constantly spam people's phones!)
+ - Stuff that immediately requires a director or general input (We don't want to constantly spam people's phones!)
