@@ -1,0 +1,2 @@
+## Location
+Upstairs in [[Rooms]]
