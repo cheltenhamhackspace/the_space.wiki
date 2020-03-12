@@ -18,7 +18,7 @@
 [[Laser Cutter]]
 
 ### Infrastructure
-TODO
+[[Fridge]]
 
 ### Digital Infrastructure
 TODO
