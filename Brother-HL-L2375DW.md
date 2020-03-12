@@ -1,2 +1,2 @@
 ## Location
-Upstairs in [[Rooms]]
+Upstairs in [[Rooms | Main room]]
