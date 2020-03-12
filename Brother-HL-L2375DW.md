@@ -1,5 +1,5 @@
 ## Location
-Upstairs in [[Main Room | Rooms]] on top of the cupboard.
+Upstairs in [[Main Room | Rooms]] on top of the laptop cupboard.
 
 ## Pricing
 
