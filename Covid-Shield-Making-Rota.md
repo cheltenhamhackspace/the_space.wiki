@@ -1,6 +1,6 @@
 
 
-Please add a star to your name if you are laser trained.
+Please add a star(*) to your name if you are laser trained.
 
 | First Header  | Morning 9-4pm | Evening 4-9pm |
 | ------------- | ------------- |------------- |
