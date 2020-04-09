@@ -6,14 +6,14 @@ Please add a star(*) to your name if you are laser trained.
 | ------------- | ------------- |------------- |
 | Thur 9th April | James P*  | Dan M*  |
 | Friday 10th April  | x  | x  |
-| Saturday 11th April  | x  | Janion*  |
+| Saturday 11th April  | Phil S*  | Janion*  |
 | Sunday 12th April  | x  | Phil S*  |
 | Monday 13th April  | Janion*  | x  |
 | Tuesday 14th April  | Neil C*  | Janion*  |
 | Wednesday 15th April  | Neil C*  | x  |
 | Thur 16th April | Neil C*, Janion*  | x  |
 | Friday 17th April  | Neil C*  | x  |
-| Saturday 18th April  | Janion*  | x  |
+| Saturday 18th April  | Janion*  | Phil S*  |
 | Sunday 19th April  | x  | x  |
 | Monday 20th April  | Neil C*  | Janion*  |
 | Tuesday 21st April  | Neil C*  | x  |
