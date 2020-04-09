@@ -9,17 +9,17 @@ Please add a star(*) to your name if you are laser trained.
 | Saturday 11th April  | x  | x  |
 | Sunday 12th April  | x  | Phil S*  |
 | Monday 13th April  | x  | x  |
-| Tuesday 14th April  | x  | x  |
-| Wednesday 15th April  | x  | x  |
-| Thur 16th April | x  | x  |
-| Friday 17th April  | x  | x  |
+| Tuesday 14th April  | Neil C*  | x  |
+| Wednesday 15th April  | Neil C*  | x  |
+| Thur 16th April | Neil C*  | x  |
+| Friday 17th April  | Neil C*  | x  |
 | Saturday 18th April  | x  | x  |
 | Sunday 19th April  | x  | x  |
-| Monday 20th April  | x  | x  |
-| Tuesday 21st April  | x  | x  |
-| Wednesday 22nd April  | x  | x  |
-| Thursday 23rd April  | x  | x  |
-| Friday 24th April  | x  | x  |
+| Monday 20th April  | Neil C*  | x  |
+| Tuesday 21st April  | Neil C*  | x  |
+| Wednesday 22nd April  | Neil C*  | x  |
+| Thursday 23rd April  | Neil C*  | x  |
+| Friday 24th April  | Neil C*  | x  |
 
 
 
