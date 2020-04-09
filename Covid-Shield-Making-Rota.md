@@ -11,7 +11,7 @@ Please add a star(*) to your name if you are laser trained.
 | Monday 13th April  | Janion*  | x  |
 | Tuesday 14th April  | Neil C*  | Janion*  |
 | Wednesday 15th April  | Neil C*  | x  |
-| Thur 16th April | Neil C*  | x  |
+| Thur 16th April | Neil C*, Janion*  | x  |
 | Friday 17th April  | Neil C*  | x  |
 | Saturday 18th April  | Janion*  | x  |
 | Sunday 19th April  | x  | x  |
@@ -19,7 +19,7 @@ Please add a star(*) to your name if you are laser trained.
 | Tuesday 21st April  | Neil C*  | x  |
 | Wednesday 22nd April  | Neil C*  | Janion*  |
 | Thursday 23rd April  | Neil C*  | x  |
-| Friday 24th April  | Neil C*  | x  |
+| Friday 24th April  | Neil C*  | Janion*  |
 
 
 
