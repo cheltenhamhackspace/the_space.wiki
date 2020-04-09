@@ -6,7 +6,7 @@ Please add a star(*) to your name if you are laser trained.
 | ------------- | ------------- |------------- |
 | Thur 9th April | James P*  | Dan M*  |
 | Friday 10th April  | x  | x  |
-| Saturday 11th April  | x  | x  |
+| Saturday 11th April  | x  | Janion*  |
 | Sunday 12th April  | x  | Phil S*  |
 | Monday 13th April  | Janion*  | x  |
 | Tuesday 14th April  | Neil C*  | Janion*  |
