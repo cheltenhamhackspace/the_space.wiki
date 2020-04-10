@@ -8,7 +8,7 @@ Please add a star(*) to your name if you are laser trained.
 | Friday 10th April  | x  | Andrew C  |
 | Saturday 11th April  | Phil S*  | Janion*  |
 | Sunday 12th April  | x  | Phil S*  |
-| Monday 13th April  | Janion*  | x  |
+| Monday 13th April  | Janion*  | Dave M  |
 | Tuesday 14th April  | Neil C*  | Janion*  |
 | Wednesday 15th April  | Neil C*  | x  |
 | Thur 16th April | Neil C*, Janion*  | x  |
