@@ -5,7 +5,7 @@ Please add a star(*) to your name if you are laser trained.
 | First Header  | Morning 9-4pm | Evening 4-9pm |
 | ------------- | ------------- |------------- |
 | Thur 9th April | James P*  | Dan M*  |
-| Friday 10th April  | x  | Andrew C  |
+| Friday 10th April  | x  | Andrew C*  |
 | Saturday 11th April  | Phil S*  | Janion*  |
 | Sunday 12th April  | x  | Phil S*  |
 | Monday 13th April  | Janion*  | Dave M  |
@@ -14,9 +14,9 @@ Please add a star(*) to your name if you are laser trained.
 | Thur 16th April | Neil C*, Janion*  | Dave M   |
 | Friday 17th April  | Neil C*  | Dave M   |
 | Saturday 18th April  | Janion*  | Phil S*  |
-| Sunday 19th April  | Martin P  | Andrew C  |
+| Sunday 19th April  | Martin P  | Andrew C*  |
 | Monday 20th April  | Neil C*  | Janion*  |
-| Tuesday 21st April  | Neil C*  | Andrew C  |
+| Tuesday 21st April  | Neil C*  | Andrew C*  |
 | Wednesday 22nd April  | Neil C*  | Janion*  |
 | Thursday 23rd April  | Neil C*  | x  |
 | Friday 24th April  | Neil C*  | Janion*  |
