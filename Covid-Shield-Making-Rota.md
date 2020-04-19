@@ -20,12 +20,12 @@ Please add a star(*) to your name if you are laser trained.
 | Wednesday 22nd April  | Neil C*  | Janion*  |
 | Thursday 23rd April  | Neil C*  | Dave M* |
 | Friday 24th April  | Neil C*  | Janion*  |
-| Saturday 25th April  | --  | --  |
+| Saturday 25th April  | --  | Phil S*  |
 | Sunday 26th April  | --  | --  |
 | Monday 27th April  | Neil C*  | --  |
-| Tuesday 28st April  | Neil C*  | --  |
+| Tuesday 28st April  | Neil C*  | Phil S*  |
 | Wednesday 29nd April  | Neil C*  | --  |
-| Thursday 30rd April  | Neil C*  | -- |
+| Thursday 30rd April  | Neil C*  | Phil S* |
 | Friday 1st May  | Neil C*  | --  |
 
 
