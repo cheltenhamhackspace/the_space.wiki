@@ -23,9 +23,9 @@ Please add a star(*) to your name if you are laser trained.
 | Saturday 25th April  | --  | Phil S*  |
 | Sunday 26th April  | --  | Martin Pill*  |
 | Monday 27th April  | Neil C*  | Janion* |
-| Tuesday 28st April  | Neil C*  | Phil S*  |
-| Wednesday 29nd April  | Neil C*  | Janion* |
-| Thursday 30rd April  | Neil C*  | Phil S* |
+| Tuesday 28th April  | Neil C*  | Phil S*  |
+| Wednesday 29th April  | Neil C*  | Janion* |
+| Thursday 30th April  | Neil C*  | Phil S* |
 | Friday 1st May  | Neil C*  | Janion* |
 
 
