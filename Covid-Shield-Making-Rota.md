@@ -15,17 +15,17 @@ Please add a star(*) to your name if you are laser trained.
 | ~~Friday 17th April~~  | Neil C*  | Dave M*  |
 | ~~Saturday 18th April~~  | Janion*  | Phil S*  |
 | ~~Sunday 19th April~~  | Martin P  | Andrew C*  |
-| Monday 20th April  | Neil C*  | Janion*  |
-| Tuesday 21st April  | Neil C*  | Andrew C*  |
-| Wednesday 22nd April  | Neil C*  | Janion*  |
-| Thursday 23rd April  | Neil C*  | Dave M* |
-| Friday 24th April  | Neil C*  | Janion*  |
-| Saturday 25th April  | Dave M*  | Phil S*  |
-| Sunday 26th April  | Mike T  | Martin Pill*  |
-| Monday 27th April  | Neil C*  | Janion* |
-| Tuesday 28th April  | Neil C*  | Phil S*  |
-| Wednesday 29th April  | Neil C*  | Janion* |
-| Thursday 30th April  | Neil C*  | Phil S* |
+| ~~Monday 20th April~~  | Neil C*  | Janion*  |
+| ~~Tuesday 21st April~~  | Neil C*  | Andrew C*  |
+| ~~Wednesday 22nd April~~  | Neil C*  | Janion*  |
+| ~~Thursday 23rd April~~  | Neil C*  | Dave M* |
+| ~~Friday 24th April~~  | Neil C*  | Janion*  |
+| ~~Saturday 25th April~~  | Dave M*  | Phil S*  |
+| ~~Sunday 26th April~~  | Mike T  | Martin Pill*  |
+| ~~Monday 27th April~~  | Neil C*  | Janion* |
+| ~~Tuesday 28th April~~  | Neil C*  | Phil S*  |
+| ~~Wednesday 29th April~~  | Neil C*  | Janion* |
+| ~~Thursday 30th April~~  | Neil C*  | Phil S* |
 | Friday 1st May  | Neil C*  | Janion* |
 | Saturday 2nd May  | xxx | xxx |
 | Sunday 3rd May  | xxx | xxx |
