@@ -31,8 +31,8 @@ Please add a star(*) to your name if you are laser trained.
 | Sunday 3rd May  | xxx | xxx |
 | Monday 4th May  | Neil C* | xxx |
 | Tuesday 5th May  | Janion* | xxx |
-| Wednesday 6th May  | Niel C* | Janion* |
+| Wednesday 6th May  | Niel C* | xxx |
 | Thursday 7th May  | Janion* | xxx |
-| Friday 8th May  | Neil C* | xxx |
+| Friday 8th May  | Neil C* | Janion* |
 | Saturday 9th May  | xxx | xxx |
 | Sunday 10th May  | xxx | xxx |
