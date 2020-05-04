@@ -32,7 +32,7 @@ Please add a star(*) to your name if you are laser trained.
 | Monday 4th May  | Neil C* | xxx |
 | Tuesday 5th May  | Janion* | xxx |
 | Wednesday 6th May  | Neil C* | xxx |
-| Thursday 7th May  | Janion* | xxx |
+| Thursday 7th May  | Janion* | Phil S* |
 | Friday 8th May  | Neil C* | Janion* |
 | Saturday 9th May  | xxx | David Martin*|
 | Sunday 10th May  | xxx | xxx |
