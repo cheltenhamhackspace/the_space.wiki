@@ -31,8 +31,18 @@ Please add a star(*) to your name if you are laser trained.
 | ~Sunday 3rd May~  | James R* | xxx |
 | ~Monday 4th May~  | Neil C* | xxx |
 | ~Tuesday 5th May~  | Janion* | 7pm David Martin* |
-| Wednesday 6th May  | Neil C* | xxx |
+| Wednesday 6th May  | Neil C* | David H |
 | Thursday 7th May  | Janion* | Phil S* |
 | Friday 8th May  | Neil C* | Janion* |
 | Saturday 9th May  | xxx | David Martin*|
 | Sunday 10th May  | James P* | xxx |
+| Monday 11th May  | xxx | xxx |
+| Tuesday 12th May  | xxx | xxx |
+| Wednesday 13th May  | xxx | xxx |
+| Thursday 14th May  | xxx | xxx |
+| Friday 15th May  | xxx | xxx |
+| Saturday 16th May  | xxx | xxx |
+| Sunday 17th May  | xxx | xxx |
+| Monday 18th May  | xxx | xxx |
+template row | th May  | xxx | xxx |
+
