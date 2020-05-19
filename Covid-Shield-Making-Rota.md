@@ -48,7 +48,7 @@ Please add a star(*) to your name if you are laser trained.
 | Wednesday 20th May  | Neil C* | xxx |
 | Thursday 21st May  | Neil C* | xxx |
 | Friday 22nd May  | Neil C* | xxx |
-| Saturday 23rd May  | xxx | xxx |
+| Saturday 23rd May  | xxx | David M* |
 | Sunday 24th May  | xxx | xxx |
 
 
