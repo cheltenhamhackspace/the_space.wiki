@@ -1,5 +1,7 @@
 [[Rooms]]
 
+[[Wish List]]
+
 [[Location]]
 
 [[Equipment]]
