@@ -1,7 +1,7 @@
 
 
 # Issues Board
-The issues board acts in the place of a traditional forum for the space, it's linked to the Slack group so anything posted to the issues board will alert within the Slack.
+The issues board acts in the place of a traditional forum for the space.
 
 ### Best used for
 - Registering issues with the space, whether that be the building or any of the tools
@@ -9,16 +9,15 @@ The issues board acts in the place of a traditional forum for the space, it's li
 - Organising Events
 
 
-# Slack Group
-- **Hackspace Members only**
+# Discord Group
 
 ### How to get it?
-IF you're on whatapp already just ask in the group and a director will send you a link, otherwise email Hello@cheltenhamhackspace.org
+Link: https://discord.gg/kXMSaasgsJ
 
 Best used for:
 - Asking questions as a member
 - Posting videos, code etc for other members
-- general chat around organisation and coordination (When you agree on something or want to update more widely, create or update an issue, slack free version has a maximum message history so stuff will get deleted over time!) 
+- general chat around organisation and coordination (When you agree on something or want to update more widely, create or update an issue, discord has a maximum message history so stuff will get deleted over time!) 
 
 # WhatsApp Group
 - **Hackspace Members only**
