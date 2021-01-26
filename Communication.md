@@ -15,7 +15,7 @@ The issues board acts in the place of a traditional forum for the space.
 Link: https://discord.gg/kXMSaasgsJ
 
 Best used for:
-- Asking questions
+- Asking questions as a non-member
 - Posting videos, code etc for other members
 - general chat around organisation and coordination (When you agree on something or want to update more widely, create or update an issue, discord has a maximum message history so stuff will get deleted over time!) 
 
