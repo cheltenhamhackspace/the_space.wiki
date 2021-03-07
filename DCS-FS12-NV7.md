@@ -14,12 +14,12 @@
 * Bios - Pheonix TrustedCore(tm) 1.84
 * Serial number - 1GW7JK1
 
-### Virtual Machines
+## Virtual Machines
 
 * Docker - (Ubuntu server 20.?) hackspace, hackspace123
 * File Server- (Ubuntu server 20.?) hackspace, hackspace123
 * ???? hackspace, hackspace123
 
+## Updates not yet applied
 
-
-
+* PERC 6/i raid controllers. - https://www.dell.com/support/home/en-mk/drivers/driversdetails?driverid=f96nr
