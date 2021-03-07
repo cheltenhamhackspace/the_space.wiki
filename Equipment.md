@@ -9,16 +9,22 @@
 
 [[PCB Engraver|PcbEngraver]]
 
-### Printers
+### Digital Infrastructure
 
-[[Hewlett Packard DraftPro DXL]]
+TODO
+[[DCS-FS12-NV7]] (File server)
+
+### Infrastructure
+
+[[Fridge]]
 
 ### Laser Cutters
 
 [[Laser Cutter]]
 
-### Infrastructure
-[[Fridge]]
+### Printers
 
-### Digital Infrastructure
-TODO
+[[Hewlett Packard DraftPro DXL]]
+
+
+
