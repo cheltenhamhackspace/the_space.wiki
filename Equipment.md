@@ -11,8 +11,8 @@
 
 ### Digital Infrastructure
 
-TODO
-[[DCS-FS12-NV7]] (File server)
+* TODO
+* [[DCS-FS12-NV7]] (File server)
 
 ### Infrastructure
 
@@ -25,6 +25,9 @@ TODO
 ### Printers
 
 [[Hewlett Packard DraftPro DXL]]
+
+### Radio
+WIP
 
 
 
