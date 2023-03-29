@@ -25,6 +25,7 @@
 ### Printers
 
 [[Hewlett Packard DraftPro DXL]]
+[3D Printers](https://github.com/cheltenhamhackspace/the_space/wiki/3D-printers)
 
 ### Radio
 WIP
