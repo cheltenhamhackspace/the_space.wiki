@@ -12,4 +12,14 @@ ToDo List:
 * finish writing up this page with a how to guide
 * fixed webcam setup
 
+# Filament Dryer
+
+The filament dryer box has a website to see the temperature and humidity and can be accessed via [http://10.0.3.78](http://10.0.3.78)
+
+ToDo List:
+* standalone unit
+* power supply for heated bed and controller
+* graphs for webpage
+* small fan for better airflow
+
 
