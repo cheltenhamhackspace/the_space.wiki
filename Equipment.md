@@ -5,28 +5,34 @@
 * If you want to discuss anything, get on the hackspace slack
 * If the device is connected, it might be filed under [[Digital Infrastructure]]
 
-### CAD
-
-[[PCB Engraver|PcbEngraver]]
-
 ### Digital Infrastructure
 
-* TODO
-* [[DCS-FS12-NV7]] (File server)
+- TODO
+- [[DCS-FS12-NV7]] (File server)
 
 ### Infrastructure
 
-[[Fridge]]
+- [[Fridge]]
 
-### Laser Cutters
+### Digital Fabrication Equipment
 
-[[Laser Cutter]]
+- [[Laser Cutter]]
+- [[Denford CNC Milling Machine]]
+- [[PCB Engraver|PcbEngraver]]
+- CNC Router
 
 ### Printers
 
-[[Hewlett Packard DraftPro DXL]]
+- [[Hewlett Packard DraftPro DXL]]
+- [[3D Printers]]
 
-[[3D Printers]]
+### Woodworking Tools
+- Table Saw
+- Bandsaw
+- Planer & Thicknesser
+- Router Table
+- Lathe
+- Scroll Saw
 
 ### Radio
 WIP
