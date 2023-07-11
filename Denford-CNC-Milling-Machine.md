@@ -1,5 +1,7 @@
 # Denford CNC Milling Machine
 
+![Class Red Equipment](https://github.com/cheltenhamhackspace/the_space/blob/master/images/wiki_info/class-red.png)
+
 This machine uses powerful motors to move spinning cutters through solid steel. These motors will easily crush and cut through any body parts which get in their way. You are responsible for ensuring your own safety; do not operate this machine if you do not feel capable of doing so safely. Trainers will always be happy to assist you if you need it, and would much rather be involved before problems occur, than after.
 
 ## Ground Rules:
