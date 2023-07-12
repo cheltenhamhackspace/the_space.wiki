@@ -19,7 +19,7 @@
 - [[Laser Cutter]]
 - [[Denford CNC Milling Machine]]
 - [[PCB Engraver|PcbEngraver]]
-- CNC Router
+- [[CNC Router]]
 
 ### Printers
 
