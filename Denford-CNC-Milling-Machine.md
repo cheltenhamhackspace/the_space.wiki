@@ -109,3 +109,8 @@ This machine uses powerful motors to move spinning cutters through solid steel. 
 - Pressing the "RUN" button will start the Gcode program running.
   - Always check that the spindle switch has been set to the ON position before starting the program.
   - Always be ready to hit the emergency stop button as soon as you see something wrong.
+  - The manual detailed below specifies supported Gcode operations
+
+## Manual for the After-Market Controller
+- An after-market controller has been fitted, and the manual can be found at: 
+   - https://github.com/cheltenhamhackspace/the_space/tree/master/machine_manuals
