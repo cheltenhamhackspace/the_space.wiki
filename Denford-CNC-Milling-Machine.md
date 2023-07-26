@@ -30,6 +30,7 @@ This machine uses powerful motors to move spinning cutters through solid steel. 
 - Simulate the Gcode to check that it looks reasonable.
   - A simple simulator web app hosted on GitHub at: https://nraynaud.github.io/webgcode.
 - Clamp workpiece in vice or to the table.
+  - Remove the handle from the vice.
 - Check that the spindle switch is set to the OFF position.
 - Install the correct tool into the spindle.
 - Set the tool position relative to the  X & Y axes.
