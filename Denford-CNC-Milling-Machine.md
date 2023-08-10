@@ -4,6 +4,8 @@
 
 This machine uses powerful motors to move spinning cutters through solid steel. These motors will easily crush and cut through any body parts which get in their way. You are responsible for ensuring your own safety; do not operate this machine if you do not feel capable of doing so safely. Trainers will always be happy to assist you if you need it, and would much rather be involved before problems occur, than after.
 
+Feeds and speeds can be calculated using our [HackMill web app](https://cheltenhamhackspace.shinyapps.io/HackMill/). Please also use this app to record the settings that you use on the mill so that we gather a collective knowledge of what the machine is capable of.
+
 ## Ground Rules:
 - Only those who have been trained by the room lead, and have signed a usage agreement, are permitted to operate the machine.
 - Never leave a running job unattended.
@@ -14,6 +16,32 @@ This machine uses powerful motors to move spinning cutters through solid steel. 
 - Never cut into the vice or table.
 - Always be ready and poised to hit the emergency stop button as soon as anything looks wrong.
 
+## Charges:
+- £5 per hour if using your own cutters.
+- £6 per hour if using hackspace HSS cutters.
+- £10 per hour if using hackspace carbide cutters*.
+
+Chargeable time is measured as any time the mill is running a program. This is displayed in the top-right corner of the screen when the job is running and when a job has been completed.
+
+* Carbide cutters not yet available, but will be soon.
+
+## Key Specs:
+- Spindle:
+  - 4000rpm max
+  - ??kW DC motor
+  - ER25 collet tool holder
+- Motion:
+  - 3 axes
+  - Max travel:
+    - ??mm X axis
+    - ??mm Y axis
+    - ??mm Z axis
+  - 300mm/s max acceleration
+  - ??mm/s rapid speed
+- Vice:
+  - 80mm jaw width
+  - 80mm max opening
+
 ## Useful things to know:
 - When the machine is first turned on, it will be in *RESET* mode. This status is displayed in the top-left corner of the screen on the machine control pad. It will not do anything until the "RESET" button on the control pad is pressed.
 - The machine can be moved in any axis using the handwheel on the pendant controller. This is only to be used to clear the tool and to set the tool position. It is not to be used to machine parts manually.
@@ -21,12 +49,13 @@ This machine uses powerful motors to move spinning cutters through solid steel. 
 - It is possible to manually write Gcode files, but extreme care must be taken as human errors can lead to catastrophic tool crashes.
 - The machine has “soft limits” which will stop a job which moves to the edge of the working envelope in any axis.
 - The spindle is run by a DC motor with a speed controller. This speed controller does not respond instantaneously to spindle speed changes, so it is easy to stall the spindle if a cut becomes too aggressive too quickly.
-- The spindle has an isolation switch to ensure that it is safe for changing tools. This is the green bistable switch under the crontol panel on the front of the machine. It should always be in the OFF position if a job is not currently running.
+- The spindle has an isolation switch to ensure that it is safe for changing tools. This is the green bistable switch under the control panel on the front of the machine. It should always be in the OFF position if a job is not currently running.
 - When the emergency stop button is pressed, the machine will stop all motors, but it will retain its current coordinates.
 
 ## Recommended Workflow:
 - Create a Gcode file using any capable software package.
   - Examples: Fusion 360, Carbide Create, FreeCAD.
+  - Use the [HackMill web app](https://cheltenhamhackspace.shinyapps.io/HackMill) to calculate feeds and speeds.
 - Simulate the Gcode to check that it looks reasonable.
   - A simple simulator web app hosted on GitHub at: https://nraynaud.github.io/webgcode.
 - Clamp workpiece in vice or to the table.
@@ -46,6 +75,7 @@ This machine uses powerful motors to move spinning cutters through solid steel. 
 - After the machine has completed the job, set the spindle switch to the OFF position.
 - Clear the tool using the pendant controller and remove the completed part.
 - Clean up the swarf and leave the machine in a usable state for the next user.
+- Even if your settings did not work well, please record your settings on the [HackMill web app](https://cheltenhamhackspace.shinyapps.io/HackMill).
 
 ## Using the Pendant Controller:
 - Press the "MODE" button repeatedly until the status bar displays "MPG".
