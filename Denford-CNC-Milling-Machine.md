@@ -4,7 +4,7 @@
 
 This machine uses powerful motors to move spinning cutters through solid steel. These motors will easily crush and cut through any body parts which get in their way. You are responsible for ensuring your own safety; do not operate this machine if you do not feel capable of doing so safely. Trainers will always be happy to assist you if you need it, and would much rather be involved before problems occur, than after.
 
-Feeds and speeds can be calculated using our [HackMill web app](https://cheltenhamhackspace.shinyapps.io/HackMill/). Please also use this app to record the settings that you use on the mill so that we gather a collective knowledge of what the machine is capable of.
+Feeds and speeds can be calculated using our [HackMill web app](https://cheltenhamhackspace.shinyapps.io/HackMill/). Please also use this app to record the settings that you use on the mill so that we gather a collective knowledge of what the machine is capable of. This also includes failed settings so that we understand the machine's limits.
 
 ## Ground Rules:
 - Only those who have been trained by the room lead, and have signed a usage agreement, are permitted to operate the machine.
@@ -23,7 +23,7 @@ Feeds and speeds can be calculated using our [HackMill web app](https://cheltenh
 
 Chargeable time is measured as any time the mill is running a program. This is displayed in the top-right corner of the screen when the job is running and when a job has been completed.
 
-* Carbide cutters not yet available, but will be soon.
+\* Carbide cutters not yet available, but will be soon.
 
 ## Key Specs:
 - Spindle:
