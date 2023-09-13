@@ -28,22 +28,24 @@ Chargeable time is measured as any time the mill is running a program. This is d
 ## Key Specs:
 - Spindle:
   - 4000rpm max
-  - ??kW DC motor
+  - 1.1kW DC motor
   - ER25 collet tool holder
 - Motion:
   - 3 axes
   - Max travel:
-    - ??mm X axis
-    - ??mm Y axis
-    - ??mm Z axis
+    - 370mm X axis
+    - 155mm Y axis
+    - 232mm Z axis (With no tool stick-out from ER25 tool holder)
   - 300mm/s max acceleration
-  - ??mm/s rapid speed
+  - 12000mm/s max speed
+  - 3000mm/s rapid speed
 - Vice:
   - 80mm jaw width
-  - 80mm max opening
+  - 64mm max opening
 
 ## Useful things to know:
 - When the machine is first turned on, it will be in *RESET* mode. This status is displayed in the top-left corner of the screen on the machine control pad. It will not do anything until the "RESET" button on the control pad is pressed.
+- When the machine turns on or off, the Z axis drops by a few millimetres. This does not update the absolute machine position though, so the work envelope shrinks each time. To get around this, the Z axis should be homed when the machine is first switched on. This is detailed later in this article.
 - The machine can be moved in any axis using the handwheel on the pendant controller. This is only to be used to clear the tool and to set the tool position. It is not to be used to machine parts manually.
 - Machine runs Gcode, models must be processed into Gcode in much the same way as for 3D printing.
 - It is possible to manually write Gcode files, but extreme care must be taken as human errors can lead to catastrophic tool crashes.
@@ -60,6 +62,7 @@ Chargeable time is measured as any time the mill is running a program. This is d
   - A simple simulator web app hosted on GitHub at: https://nraynaud.github.io/webgcode.
 - Clamp workpiece in vice or to the table.
   - Remove the handle from the vice.
+- Home the Z axis.
 - Check that the spindle switch is set to the OFF position.
 - Install the correct tool into the spindle.
 - Set the tool position relative to the  X & Y axes.
@@ -76,6 +79,18 @@ Chargeable time is measured as any time the mill is running a program. This is d
 - Clear the tool using the pendant controller and remove the completed part.
 - Clean up the swarf and leave the machine in a usable state for the next user.
 - Even if your settings did not work well, please record your settings on the [HackMill web app](https://cheltenhamhackspace.shinyapps.io/HackMill).
+
+## Homing the Axes
+- On the machine control pad, press the “2ND” button.
+  - The status in the top-left corner of the screen should display “2ND”.
+- Press the “Z-”/”HOME” button.
+  - The status in the top-left corner of the screen should display “HOME”.
+- Press the button relating to the axis to home:
+  - For the X axis press the “X+”/”X” button.
+  - For the Y axis press the “Y+”/”Y” button.
+  - For the Z axis press the “Z+”/”Z” button.
+  - For all axes press the “Z-”/”HOME” button.
+- Wait for the axes to finish moving.
 
 ## Using the Pendant Controller:
 - Press the "MODE" button repeatedly until the status bar displays "MPG".
