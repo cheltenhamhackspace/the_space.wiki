@@ -12,6 +12,18 @@ ToDo List:
 * finish writing up this page with a how to guide
 * fixed webcam setup
 
+Auto bed levelling
+add the following Gcode to the start of your file
+G28 ; Home all axes
+M140 S{material_bed_temperature_layer_0} ; set the heated bed temperature
+M190 S{material_bed_temperature_layer_0} ; Wait for heated bed to reach temperature
+M104 S160 ; warm up the extruder
+G29 ; Auto bed-level
+G92 E0 ; reset the extruder
+
+If you are using Cura, it should look like this:
+![TMS FDM auto bed leveling](https://github.com/cheltenhamhackspace/the_space/assets/56128454/614d5c00-d955-4167-a28f-c30b8a3f4599)
+
 # Filament Dryer
 
 The filament dryer box has a website to see the temperature and humidity and can be accessed via [http://10.0.3.78](http://10.0.3.78)
