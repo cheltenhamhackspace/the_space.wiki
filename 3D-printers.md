@@ -21,7 +21,7 @@ M104 S160 ; warm up the extruder
 G29 ; Auto bed-level
 G92 E0 ; reset the extruder
 
-If you are using Cura, it should look like this:
+If you are using Cura, go to Settings, Printer, Manage Printers. click on the FDM printer and then Machine Settings. It should look like this:
 ![TMS FDM auto bed leveling](https://github.com/cheltenhamhackspace/the_space/assets/56128454/614d5c00-d955-4167-a28f-c30b8a3f4599)
 
 # Filament Dryer
