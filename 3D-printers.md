@@ -1,4 +1,4 @@
-###  3D Printing Tutorial
+#  3D Printing Tutorial
 
 ## What is 3D printing?
 
@@ -12,7 +12,7 @@ Step 5 - Clean up
 
 ## Step 1 - Create or obtain a 3D object
 
-# Where can I get pre-made models?
+### Where can I get pre-made models?
 You can download 3D models that people have already made. They usually come as .STL, .OBJ or .3MF
 
 Try these websites
@@ -20,7 +20,7 @@ Thingiverse.com
 Printables.com
 3DCults.com
 
-# How to make a 3D model
+### How to make a 3D model
 
 A good simple web based 3D model system is ThinkerCAD.com. This is as simple as dragging blocks onto a canvas, resizing them and adding more blocks.
 
@@ -45,7 +45,7 @@ Once you have designed your model, it needs to be saved as a .STL, .OBJ or .3MF
 -- to be written
 
 
-# Creality Ender 3 pro
+## Creality Ender 3 pro
 Uses OctoPrint to manage 3D prints over the network
 access the printer via [http://10.0.3.142](http://10.0.3.142) when connected to the Hackspace WiFi. 
 
@@ -71,7 +71,7 @@ G92 E0 ; reset the extruder
 If you are using Cura, go to Settings, Printer, Manage Printers. click on the FDM printer and then Machine Settings. It should look like this:
 ![TMS FDM auto bed leveling](https://github.com/cheltenhamhackspace/the_space/assets/56128454/614d5c00-d955-4167-a28f-c30b8a3f4599)
 
-# Filament Dryer
+## Filament Dryer
 
 The filament dryer box has a website to see the temperature and humidity and can be accessed via [http://10.0.3.78](http://10.0.3.78)
 
