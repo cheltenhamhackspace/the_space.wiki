@@ -40,8 +40,16 @@ This machine uses a powerful motor to spin an exposed blade. Band saws are capab
 ## Usage:
 
 ### Straight Cuts:
+- Set the fence at the desired position, as parallel to the blade as possible.
+- Gently push the board through the blade. This saw is not especially powerful, so a conservative feed rate is important.
+  - If the motor significantly slows or stalls, reduce the pressure used to push the board into the blade.
+- Use a push-stick to push the last part of the board through the cut, or reach around the open side to pull the board through.
 
 ### Curved Cuts:
+- Remove the fence from the table.
+- Try to turn the board smoothly, without pushing sideways on the blade.
+- Remember than the wider the blade, the larger the minimum radius it can cut.
+- Do not try to force a wide blade to cut a tight curve. This will result in the blade wearing out or snapping.
 
 ## Changing Blades:
 Users should not need to change blades, please talk to the room lead if you find that you need to.
