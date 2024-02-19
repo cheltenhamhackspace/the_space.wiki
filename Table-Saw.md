@@ -38,7 +38,7 @@ This machine uses a powerful motor to spin an exposed blade. Table saws are capa
   - T-slot width: 15/19mm
   - T-slot depth: 7mm
 
-## Useful things to know:
+## Useful Things to Know:
 - The blade will continue spinning for a significant amount of time after the machine has been switched off.
 - As a rough guide, the blade should only be raised far enough that the teeth protrude ~5mm above the top surface of the work. This prevents excess danger of unnecessary amounts of blade sticking out.
 - Sometimes when rip cutting solid wood, internal tension in the wood can be released, causing the cut to pinch onto the blade. This can be very dangerous as the board can be kicked back towards you. If you notice the cut becoming significantly more difficult, switch off the saw without retracting the board, then assess the situation before continuing.
@@ -46,7 +46,7 @@ This machine uses a powerful motor to spin an exposed blade. Table saws are capa
 ## Usage:
 Before any cut, run through the movement of pushing the material over the saw with the blade fully retracted. This will alert you to any difficult movements, or lack of space for the material.
 
-### Rip cuts:
+### Rip Cuts:
 A rip cut is when a board is cut along its long dimension, using the fence to guide the board through the blade.
 - Ensure that the faces touching the table and fence are flat. This will prevent the board from shifting part-way through the cut, causing the blade to bind and the board to be kicked back towards you.
 - Keep a small amount of pressure pressing the board into the fence throughout the cut. If the board wanders away from the fence, then it can catch the blade and kick back towards you.
@@ -54,7 +54,7 @@ A rip cut is when a board is cut along its long dimension, using the fence to gu
 - Turn the saw off, and wait for the blade to stop before reaching over the blade to collect the board and offcut.
 - Always push the material between the blade and the fence. A loose board between the blade and fence can catch the blade and be kicked back towards you. (Are you seeing a theme here?)
 
-## Cross cuts
+## Cross Cuts
 A cross cut is when a board is cut along its short dimensions, using a sled, carriage or mitre-gauge to guide the board through the blade.
 - This table saw is fitted with a crosscut carriage with an adjustable fence. This allows boards to be positioned and clamped securely for a very safe cut.
 - The carriage fence has a stop-block which can be used to position boards repeatably, giving identical parts.
@@ -63,8 +63,8 @@ A cross cut is when a board is cut along its short dimensions, using a sled, car
 - If repeating cuts, it should be fine to allow each new cut to push the previous cut along the table. If the offcuts are becoming bunched up or are encroaching on the blade, then switch off the saw and clear the table.
 - Be aware that the back surface of the board can splinter outwards as the teeth leave the cut. This can be prevented by having a sacrificial board behind the workpiece to support the back surface as the blade leaves the cut.
 
-## Changing Tools:
+## Changing Blades:
 Users should not need to change tools, please talk to the room lead if you find that you need to.
 
-### Tool change process
+### Blade Change Process
 - TODO
