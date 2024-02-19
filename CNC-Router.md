@@ -14,6 +14,27 @@ This machine is homemade, so it won't stand up to the same amount of abuse as a 
 - Always check that the spindle has been switched on before starting the program.
 - Always be ready and poised to hit the emergency stop button as soon as anything looks wrong.
 
+## Charges:
+- £1 per hour if using your own cutters.
+- £2 per hour if using hackspace cutters.
+
+Chargeable time is measured as any time the router is running a program. This is displayed in the Universal GCode Sender UI, if you are using that.
+
+## Key Specs:
+- Spindle:
+  - Katsu trim router
+    - 710W
+    - 10,000 - 30,000 RPM
+    - 6mm, 8mm, 1/4" and 3/8" collets available
+- Motion:
+  - 3 axes
+  - Max travel:
+    - 380mm X axis
+    - 340mm Y axis
+    - 75mm Z axis (From spoil board to bottom of gantry)
+  - 1200mm/s max lateral speed
+  - 600mm/s max vertical speed
+
 ## Useful things to know:
 - This machine has no ability to read a file itself, it simply runs GRBL. It must be controlled by an external computer using a Gcode sender.
   - Suggested: [Universal Gcode sender](https://winder.github.io/ugs_website/).
@@ -31,13 +52,11 @@ This machine is homemade, so it won't stand up to the same amount of abuse as a 
   - A simple simulator web app hosted on GitHub at: https://nraynaud.github.io/webgcode.
 - Clamp/screw workpiece to the bed.
 - Install the correct tool into the spindle.
-- Set the tool position relative to the  X & Y axes.
-- Set the Z axis tool position 10-20mm above the actual position.
-- Load the Gcode file on the computer.
+- Set the tool position relative to the  X, Y & Z axes.
+- Set the Z axis tool position 10-20mm above the top surface of the material.
+- Load the Gcode file into *Universal GCode Sender* (UGS) on the computer.
 - Ensure that you are able to hit the emergency stop button the instant you see anything wrong.
-- Run the first few moves of the Gcode to ensure that the tool is doing what is expected.
-- Stop the job.
-- Reset the Z axis tool position to the real position.
+- Use the "Trace outline" button above the 3D toolpath preview on the right hand side of the window.
 - Turn on the spindle.
 - Run the Gcode.
 - Watch the machine through the entirety of the job.
