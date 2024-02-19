@@ -64,7 +64,7 @@ A cross cut is when a board is cut along its short dimensions, using a sled, car
 - Be aware that the back surface of the board can splinter outwards as the teeth leave the cut. This can be prevented by having a sacrificial board behind the workpiece to support the back surface as the blade leaves the cut.
 
 ## Changing Blades:
-Users should not need to change tools, please talk to the room lead if you find that you need to.
+Users should not need to change blades, please talk to the room lead if you find that you need to.
 
 ### Blade Change Process
 - TODO
