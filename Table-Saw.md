@@ -54,7 +54,7 @@ A rip cut is when a board is cut along its long dimension, using the fence to gu
 - Turn the saw off, and wait for the blade to stop before reaching over the blade to collect the board and offcut.
 - Always push the material between the blade and the fence. A loose board between the blade and fence can catch the blade and be kicked back towards you. (Are you seeing a theme here?)
 
-## Cross Cuts
+### Cross Cuts
 A cross cut is when a board is cut along its short dimensions, using a sled, carriage or mitre-gauge to guide the board through the blade.
 - This table saw is fitted with a crosscut carriage with an adjustable fence. This allows boards to be positioned and clamped securely for a very safe cut.
 - The carriage fence has a stop-block which can be used to position boards repeatably, giving identical parts.
