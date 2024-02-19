@@ -16,8 +16,21 @@ This machine uses a powerful motor to spin an exposed blade. Table saws are capa
 
 ## Key Specs:
 - Motor:
+  - 1100w (1.5hp)
+  - No-load blade speed: 4700RPM
 - Blades:
+  - Diameter: 200mm
+  - Bore: 30mm
+  - Blade Tilt:	Up to 45 degrees
+  - Max cutting depth at 90 degrees: 60mm
+  - Max cutting depth at 45 degrees: 47mm
 - Capacity:
+  - Main table size: 530mm x 1000mm
+  - Maximum ripping width using fence: 730mm
+  - Crosscut table size: 400mm x 180mm
+  - Table height: 880mm
+  - T-slot width: 15/19mm
+  - T-slot depth: 7mm
 
 ## Useful things to know:
 - The blade will continue spinning for a significant amount of time after the machine has been switched off.
