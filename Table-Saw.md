@@ -40,8 +40,8 @@ This machine uses a powerful motor to spin an exposed blade. Table saws are capa
 
 ## Useful things to know:
 - The blade will continue spinning for a significant amount of time after the machine has been switched off.
-- As a rough guide, the blade should only be raised far enough that the teeth protrude ~5mm above the top surface of the work. This prevents excess danger of unnecessary amounts of blade sticking out .
-- Tension wood
+- As a rough guide, the blade should only be raised far enough that the teeth protrude ~5mm above the top surface of the work. This prevents excess danger of unnecessary amounts of blade sticking out.
+- Sometimes when rip cutting solid wood, internal tension in the wood can be released, causing the cut to pinch onto the blade. This can be very dangerous as the board can be kicked back towards you. If you notice the cut becoming significantly more difficult, switch off the saw without retracting the board, then assess the situation before continuing.
 
 ## Usage:
 Before any cut, run through the movement of pushing the material over the saw with the blade fully retracted. This will alert you to any difficult movements, or lack of space for the material.
