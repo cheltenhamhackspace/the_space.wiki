@@ -18,7 +18,7 @@ This machine uses a powerful motor to spin an exposed blade. Table saws are capa
 - Never pull a workpiece back through the blade while the blade is spinning.
 - Never reach over the blade while it is spinning.
 - Never remove the riving knife positioned at the back of the blade. A low-profile riving knife has been fitted to allow for partial cuts, so there should never be a reason to remove it.
-- This machine is intended for cutting wood and soft plastics
+- This machine is intended for cutting wood and soft plastics only.
 
 ## Key Specs:
 - Motor:
