@@ -4,7 +4,7 @@
 
 "*Assume that all power tools are trying to kill you, and all hand tools are blood-seeking opportunists*" Mike T. 2023
 
-This machine uses a powerful motor to spin an exposed blade. Table saws are capable to causing life-changing injuries which occur in a fraction of a second. You are responsible for ensuring your own safety; do not operate this machine if you do not feel capable of doing so safely. Trainers will always be happy to assist you if you need it, and would much rather be involved before problems occur, than after.
+This machine uses a powerful motor to spin an exposed blade. Table saws are capable of causing life-changing injuries which occur in a fraction of a second. You are responsible for ensuring your own safety; do not operate this machine if you do not feel capable of doing so safely. Trainers will always be happy to assist you if you need it, and would much rather be involved before problems occur, than after.
 
 ## Ground Rules:
 - Only those who have been trained by the room lead, and have signed a usage agreement, are permitted to operate the machine.
