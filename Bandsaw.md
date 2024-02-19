@@ -40,24 +40,27 @@ This machine uses a powerful motor to spin an exposed blade. Band saws are capab
 ## Usage:
 
 ### Straight Cuts:
-A rip cut is when a board is cut along its long dimension, using the fence to guide the board through the blade.
-- Ensure that the faces touching the table and fence are flat. This will prevent the board from shifting part-way through the cut, causing the blade to bind and the board to be kicked back towards you.
-- Keep a small amount of pressure pressing the board into the fence throughout the cut. If the board wanders away from the fence, then it can catch the blade and kick back towards you.
-- At the end of the cut, push the board all the way past the blade using a push-stick. There are push-sticks available, usually close to the saw.
-- Turn the saw off, and wait for the blade to stop before reaching over the blade to collect the board and offcut.
-- Always push the material between the blade and the fence. A loose board between the blade and fence can catch the blade and be kicked back towards you. (Are you seeing a theme here?)
 
-## Curved Cuts
-A cross cut is when a board is cut along its short dimensions, using a sled, carriage or mitre-gauge to guide the board through the blade.
-- This table saw is fitted with a crosscut carriage with an adjustable fence. This allows boards to be positioned and clamped securely for a very safe cut.
-- The carriage fence has a stop-block which can be used to position boards repeatably, giving identical parts.
-- Is using the rip fence as a stop-block, ensure that the offcut will not be left touching both the blade and the fence once the cut is complete, as this could result in the offcut being kicked back towards you.
-  - To prevent this, a small piece of wood can be clamped against the rip fence, far back from the blade. This allows for the position to be accurately repeated without pinching the offcut between the blade and the fence.
-- If repeating cuts, it should be fine to allow each new cut to push the previous cut along the table. If the offcuts are becoming bunched up or are encroaching on the blade, then switch off the saw and clear the table.
-- Be aware that the back surface of the board can splinter outwards as the teeth leave the cut. This can be prevented by having a sacrificial board behind the workpiece to support the back surface as the blade leaves the cut.
+### Curved Cuts:
 
 ## Changing Blades:
-Users should not need to change tools, please talk to the room lead if you find that you need to.
+Users should not need to change blades, please talk to the room lead if you find that you need to.
 
-### Blade Change Process
+### Blade Change Process:
+- Remove the measuring bar from the front of the table.
+- Remove the bolt from the front edge of the table.
+- De-tension the blade by turning the knob on the top of the saw.
+- Open both front panels by turning the knobs 90 degrees.
+- Pull the blade out of the front of the saw, being careful to not catch other parts of the saw.
+- Install the new blade in reverse of how the first blade was removed.
+- Set the tracking of the new blade.
+- Set the blade guides for the new blade.
+
+### Blade Tracking Adjustment:
+- TODO
+
+### Blade Guide Adjustment:
+#### Top Guide:
+- TODO
+#### Bottom Guide:
 - TODO
