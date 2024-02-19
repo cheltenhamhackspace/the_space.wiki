@@ -30,7 +30,7 @@
 - [[Table Saw|Charnwood Table Saw]]
 - [[Bandsaw|Record Bandsaw]]
 - Planer & Thicknesser
-- Router Table
+- [[Router Table|Record Router Table]]
 - Lathe
 - Scroll Saw
 
