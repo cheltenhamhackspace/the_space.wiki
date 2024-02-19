@@ -19,11 +19,9 @@ Feeds and speeds can be calculated using our [HackMill web app](https://cheltenh
 ## Charges:
 - £5 per hour if using your own cutters.
 - £6 per hour if using hackspace HSS cutters.
-- £10 per hour if using hackspace carbide cutters*.
+- £10 per hour if using hackspace carbide cutters.
 
 Chargeable time is measured as any time the mill is running a program. This is displayed in the top-right corner of the screen when the job is running and when a job has been completed.
-
-\* Carbide cutters not yet available, but will be soon.
 
 ## Key Specs:
 - Spindle:
