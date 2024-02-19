@@ -1,4 +1,4 @@
-# Record BS250 Bandsaw
+# Record BS250 10" Bandsaw
 
 ![Class Orange Equipment](https://github.com/cheltenhamhackspace/the_space/blob/master/images/wiki_info/class-orange.png)
 
