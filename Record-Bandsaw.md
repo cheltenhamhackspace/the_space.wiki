@@ -40,12 +40,14 @@ This machine uses a powerful motor to spin an exposed blade. Band saws are capab
 ## Usage:
 
 ### Straight Cuts:
+Bandsaws can make straight cuts, but they do not give a good surface finish. Smoothing will be required for most purposes as an additional step.
 - Set the fence at the desired position, as parallel to the blade as possible.
 - Gently push the board through the blade. This saw is not especially powerful, so a conservative feed rate is important.
   - If the motor significantly slows or stalls, reduce the pressure used to push the board into the blade.
 - Use a push-stick to push the last part of the board through the cut, or reach around the open side to pull the board through.
 
 ### Curved Cuts:
+Unlike a table saw, a bandsaw can cut curves. This is relatively safe, because the exposed blade is always moving downwards, so the workpiece cannot catch and be kicked back towards you.
 - Remove the fence from the table.
 - Try to turn the board smoothly, without pushing sideways on the blade.
 - Remember than the wider the blade, the larger the minimum radius it can cut.
