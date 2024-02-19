@@ -27,8 +27,8 @@
 - [[3D Printers]]
 
 ### Woodworking Tools
-- [[Table Saw]]
-- Bandsaw
+- [[Table Saw|Charnwood Table Saw]]
+- [[Bandsaw|Record Bandsaw]]
 - Planer & Thicknesser
 - Router Table
 - Lathe
