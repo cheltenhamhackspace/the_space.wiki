@@ -1,4 +1,4 @@
-# Record RPMS-R Router Table with Triton <MODEL> 1/2" Router
+# Record RPMS-R Router Table with Triton TRB 001 1/2" Router
 
 ![Class Red Equipment](https://github.com/cheltenhamhackspace/the_space/blob/master/images/wiki_info/class-red.png)
 
@@ -18,8 +18,8 @@ This machine uses a powerful motor to spin an exposed cutter. Router tables are 
 
 ## Key Specs:
 - Motor:
-  - ?w (?hp)
-  - No-load cutter speed: ?RPM
+  - 2000w (2.5hp)
+  - No-load cutter speed: 8,000 - 20,000 RPM
 - Cutters:
   - Max cutter diameter: ?mm
   - 1/2" collet
