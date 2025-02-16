@@ -150,7 +150,7 @@ Chargeable time is measured as any time the mill is running a program. This is d
   - Use the "Y+" and "Y-" buttons to move up and down the file list.
   - Use the "Z-"/"ENTER" button to open a folder or select a file.
 - When the file has been selected, its name will be displayed in the top bar of the screen.
-- Pressing the "RUN" button will start the Gcode program running.
+- Pressing the "START" button will start the Gcode program running.
   - Always check that the spindle switch has been set to the ON position before starting the program.
   - Always be ready to hit the emergency stop button as soon as you see something wrong.
   - The manual detailed below specifies supported Gcode operations
